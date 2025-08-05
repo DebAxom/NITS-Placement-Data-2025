@@ -1,0 +1,11 @@
+[project]
+name = "NITS-placement-data-2025"
+version = "0.1.0"
+description = "This project is about placement data of NIT Silchar 2025"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=6.30.0",
+    "numpy>=2.3.2",
+    "pandas>=2.3.1",
+]
